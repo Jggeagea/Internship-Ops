@@ -15,6 +15,14 @@
     "rollback": "node update-system.mjs rollback",
     "liveness": "node check-liveness.mjs",
     "scan": "node scan.mjs",
+    "postscan": "node sync-to-vault.mjs",
+    "scan:linkedin": "node scan-linkedin.mjs",
+    "postscan:linkedin": "node sync-to-vault.mjs",
+    "scan:boards": "node scan-boards.mjs",
+    "postscan:boards": "node sync-to-vault.mjs",
+    "scan:all": "node scan.mjs && node scan-linkedin.mjs && node scan-boards.mjs && node sync-to-vault.mjs",
+    "sync": "node sync-to-vault.mjs",
+    "postmerge": "node sync-to-vault.mjs",
     "gemini:eval": "node gemini-eval.mjs"
   },
   "keywords": [

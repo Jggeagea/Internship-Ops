@@ -1,0 +1,10 @@
+{
+  "_doc": "Sidecar metadata for applications.md. Keys are report_id (e.g. '5' for report 005). Holds fields that don't fit the canonical tracker schema without breaking other parsers (merge-tracker, dedup, dashboard, etc.). Edit by hand or via /career-ops apply.",
+  "_schema": {
+    "applied": "YYYY-MM-DD — date the application was submitted",
+    "deadline": "YYYY-MM-DD — application close date if known",
+    "channel": "email | contact-form | linkedin | careers-page",
+    "follow_up_sent": "YYYY-MM-DD — date last follow-up was sent"
+  },
+  "entries": {}
+}
